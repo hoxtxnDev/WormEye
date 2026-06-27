@@ -1,10 +1,14 @@
-# WormEye
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&text=WormEye&fontSize=70&fontColor=FF073A&animation=twinkling&stroke=FF0000&strokeWidth=1&desc=Geolocalizacion+CDR+Offline&descSize=18&descAlign=center" alt="WormEye" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-2363EB?style=flat&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-3.0-150458?style=flat&logo=pandas&logoColor=white)
-![folium](https://img.shields.io/badge/folium-0.20-31A53E?style=flat&logo=folium&logoColor=white)
-![License](https://img.shields.io/badge/License-GPLv3-blue?style=flat)
-![Version](https://img.shields.io/badge/Version-1.0.0-FF073A?style=flat)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-2363EB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-3.0-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/folium-0.20-31A53E?style=flat&logo=folium&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-GPLv3-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Version-1.0.0-FF073A?style=flat" />
+</p>
 
 **Visualización geoespacial de registros de antenas celulares (CDR).**
 

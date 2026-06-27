@@ -746,7 +746,7 @@ class GeneradorMapa:
         sidebar_html = (
             f'<div id="wormeye-sidebar">'
             f'<div id="ws-header">'
-            f'<span style="color:{COLOR_RUTA};font-weight:bold;">WormEye</span>'
+            f'<span style="color:#FF073A;font-weight:bold;text-shadow:0 0 6px #FF073A;">WormEye</span>'
             f'<span style="color:#555;margin-left:8px;">{total} pings</span>'
             f'{pred_html}'
             f'</div>'
@@ -862,6 +862,7 @@ class GeneradorMapa:
         </script>
         """
 
+        mapa.get_root().header.add_child(folium.Element("<title>WormEye — Geolocalizacion CDR</title>"))
         mapa.get_root().header.add_child(folium.Element(sidebar_css))
         mapa.get_root().html.add_child(folium.Element(sidebar_html))
         mapa.get_root().html.add_child(folium.Element(sidebar_js))
