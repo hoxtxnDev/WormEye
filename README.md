@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&text=WormEye&fontSize=70&fontColor=FF073A&animation=twinkling&stroke=FF0000&strokeWidth=1&desc=Geolocalizacion+CDR+Offline&descSize=18&descAlign=center" alt="WormEye" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&text=WormEye&fontSize=70&fontColor=FF073A&animation=twinkling&stroke=FF0000&strokeWidth=1" alt="WormEye" />
 </p>
 
 <p align="center">
